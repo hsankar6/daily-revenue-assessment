@@ -1,0 +1,11 @@
+
+Revenue extraction methodology
+
+1. Opened the provided Daily Revenue interactive chart.
+2. Identified the date buttons using Chrome Developer Tools.
+3. Selected each date button programmatically.
+4. Captured the exact revenue digit image displayed in the tooltip.
+5. Read and transcribed the whole-dollar values for D01 through D12.
+6. Cross-checked the extracted values against the displayed digit images.
+
+All values are exact whole-dollar amounts, not estimates from the chart axis.
